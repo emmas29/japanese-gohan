@@ -46,7 +46,56 @@
         "しょうゆ、酢、酒をマーロウの入れ物に入れておく。",
         "長ねぎを炒め、砂糖とマーロウの中身を入れ、ひと煮立ちさせる。",
         "鶏もも肉ときゅうりがのっている皿にかける。"
-      ]
+      ],
+      "description": "ねぎの香りと甘酸っぱい味わいが楽しめる、鶏肉にもよく合うソースです。",
+      "en": {
+        "title": "Japanese Scallion Sauce",
+        "description": "A fragrant, sweet and tangy scallion sauce that is especially good with chicken.",
+        "ingredients": [
+          {
+            "name": "Japanese long scallion",
+            "amount": "1–2 stalks"
+          },
+          {
+            "name": "Vegetable oil",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Sliced red chili peppers",
+            "amount": "1–2 peppers"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1/2 cup"
+          },
+          {
+            "name": "Vinegar",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Sake",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "1 1/2 tbsp"
+          },
+          {
+            "name": "Chicken thighs",
+            "amount": "2 thighs (optional)"
+          },
+          {
+            "name": "Cucumbers",
+            "amount": "2 (optional)"
+          }
+        ],
+        "steps": [
+          "Finely chop the scallions.",
+          "Combine the soy sauce, vinegar and sake in a container.",
+          "Sauté the scallions, add the sugar and the sauce mixture, and bring briefly to a boil.",
+          "Pour over a plate of chicken thighs and cucumber."
+        ]
+      }
     },
     {
       "id": "piman-amakarani",
@@ -86,7 +135,48 @@
         "ピーマンを炒める。",
         "オリーブオイル，本だし，しょうゆ，酒，みりん，砂糖を入れ、さらに少し炒め、フタをして弱火で5分。",
         "フタを外し、強火で汁気を飛ばす。クタッとなったら完成。"
-      ]
+      ],
+      "description": "ピーマンを甘辛く味付けした、ごはんによく合う一品です。",
+      "en": {
+        "title": "Sweet and Savory Simmered Peppers",
+        "description": "Tender green peppers in a sweet and savory sauce, perfect with rice.",
+        "ingredients": [
+          {
+            "name": "Japanese green peppers",
+            "amount": "6–10"
+          },
+          {
+            "name": "Olive oil or vegetable oil",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Hondashi stock granules",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1/2 tsp"
+          },
+          {
+            "name": "Sake",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Mirin",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "1 1/2 tbsp"
+          }
+        ],
+        "steps": [
+          "Cut the peppers into bite-sized pieces.",
+          "Stir-fry the peppers.",
+          "Add the oil, dashi, soy sauce, sake, mirin and sugar. Stir-fry briefly, cover and cook over low heat for 5 minutes.",
+          "Uncover and cook over high heat until the liquid evaporates and the peppers soften."
+        ]
+      }
     },
     {
       "id": "potato-butter",
@@ -127,7 +217,49 @@
         "じゃがいもを入れ，落し蓋をして中火で10分ほど煮る。",
         "中まで火が入っていたら強火にして水分を飛ばす。",
         "時々鍋をゆすりながら火にかけ，水分が飛んだらバターを加えて火を止める。"
-      ]
+      ],
+      "description": "皮付きのじゃがいもを甘辛く煮て、バターで仕上げます。",
+      "en": {
+        "title": "Sweet-Savory New Potatoes with Butter",
+        "description": "Skin-on potatoes simmered in a sweet soy glaze and finished with butter.",
+        "ingredients": [
+          {
+            "name": "Potatoes",
+            "amount": "2–7"
+          },
+          {
+            "name": "Mirin",
+            "amount": "3 tbsp"
+          },
+          {
+            "name": "Sake",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Water",
+            "amount": "120 ml"
+          },
+          {
+            "name": "Butter",
+            "amount": "5 g"
+          }
+        ],
+        "steps": [
+          "Cut the unpeeled potatoes into bite-sized pieces.",
+          "Combine the mirin, sake, soy sauce, sugar and water in a small saucepan.",
+          "Add the potatoes, cover with a drop lid and simmer over medium heat for about 10 minutes.",
+          "Once cooked through, turn up the heat to reduce the liquid.",
+          "Shake the pan occasionally. When the liquid has evaporated, add the butter and turn off the heat."
+        ]
+      }
     },
     {
       "id": "hiratake-gohann",
@@ -166,7 +298,47 @@
         "ヒラタケを手でほぐす。",
         "炊飯器に米，しょうゆ，酒，みりん，顆粒和風だしを入れてまぜる。水を1.5合の目盛りまで注いで混ぜ合わせ，ヒラタケを入れて炊飯する。",
         "炊きあがったら粗みじん切りのミョウガを加えてふんわりと混ぜ合わせる。"
-      ]
+      ],
+      "description": "ヒラタケとみょうがの香りを楽しむ炊き込みごはんです。",
+      "en": {
+        "title": "Oyster Mushroom Takikomi Gohan",
+        "description": "Japanese seasoned rice cooked with oyster mushrooms and finished with fragrant myoga ginger.",
+        "ingredients": [
+          {
+            "name": "Uncooked rice",
+            "amount": "1.5 rice-cooker cups (270 ml)"
+          },
+          {
+            "name": "Oyster mushrooms",
+            "amount": "1 pack"
+          },
+          {
+            "name": "Myoga ginger",
+            "amount": "1"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Sake",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Mirin",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Instant Japanese dashi",
+            "amount": "2 tsp"
+          }
+        ],
+        "steps": [
+          "Tear the mushrooms into small pieces.",
+          "Put the rice, soy sauce, sake, mirin and dashi in a rice cooker and mix. Add water to the 1.5-cup mark, mix again, add the mushrooms and cook.",
+          "Once cooked, fold in the coarsely chopped myoga."
+        ]
+      }
     },
     {
       "id": "satsumaimo-tennpura",
@@ -197,7 +369,39 @@
         "さつまいもを皮付きのまま1cm幅の輪切りにし，水に10分ほどさらす。",
         "ボウルに薄力粉，片栗粉，卵黄，水を入れて粉っぽさがなくなるまでよく混ぜ，水気を切ったさつまいもをくぐらせる。",
         "フライパンに揚げ油を注ぎ，熱し，さつまいもを入れる。火が通るまで6分程揚げ，油を切る。"
-      ]
+      ],
+      "description": "さつまいもの甘みを楽しめる、さくっとした天ぷらです。",
+      "en": {
+        "title": "Sweet Potato Tempura",
+        "description": "Crisp tempura that lets the natural sweetness of sweet potato shine.",
+        "ingredients": [
+          {
+            "name": "Sweet potato",
+            "amount": "250 g"
+          },
+          {
+            "name": "Cake flour",
+            "amount": "50 g"
+          },
+          {
+            "name": "Potato starch",
+            "amount": "3 tbsp"
+          },
+          {
+            "name": "Egg yolk",
+            "amount": "1"
+          },
+          {
+            "name": "Water",
+            "amount": "60 g"
+          }
+        ],
+        "steps": [
+          "Cut the unpeeled sweet potato into 1 cm rounds and soak in water for 10 minutes.",
+          "Mix the flour, starch, egg yolk and water until no dry flour remains. Drain the sweet potato and dip it in the batter.",
+          "Heat frying oil in a pan. Fry the sweet potato for about 6 minutes until cooked through, then drain."
+        ]
+      }
     },
     {
       "id": "kabu-tsukemono",
@@ -228,11 +432,43 @@
         "かぶを薄切りにし，塩をして10分おく。しんなりしたら手で水気をしぼる。",
         "砂糖，塩，酢，顆粒和風だしを耐熱容器に入れ，600Wで20秒温める。",
         "甘酢にかぶをつけ30分ほどおく。"
-      ]
+      ],
+      "description": "さっぱりとした甘酢で漬ける、手軽なかぶのお漬物です。",
+      "en": {
+        "title": "Sweet and Sour Pickled Turnips",
+        "description": "A refreshing, easy pickle of thinly sliced turnips in sweet vinegar.",
+        "ingredients": [
+          {
+            "name": "Turnips",
+            "amount": "2"
+          },
+          {
+            "name": "Sugar",
+            "amount": "1 1/2 tbsp"
+          },
+          {
+            "name": "Salt",
+            "amount": "a pinch"
+          },
+          {
+            "name": "Vinegar",
+            "amount": "2 1/2 tbsp"
+          },
+          {
+            "name": "Instant Japanese dashi",
+            "amount": "1 tsp"
+          }
+        ],
+        "steps": [
+          "Thinly slice the turnips, sprinkle with salt and leave for 10 minutes. Once softened, squeeze out the water.",
+          "Place the sugar, salt, vinegar and dashi in a microwave-safe container and heat at 600 W for 20 seconds.",
+          "Marinate the turnips in the sweet vinegar for about 30 minutes."
+        ]
+      }
     },
     {
       "id": "su-tamago",
-      "title": "酢じょうゆ卵",
+      "title": "ラーメンの酢じょうゆ卵",
       "ingredients": [
         {
           "name": "卵",
@@ -253,7 +489,33 @@
       ],
       "steps": [
         "ポリ袋にしょうゆ，酢，砂糖を入れ，ゆで卵を入れ，冷蔵庫で2〜3時間置く。"
-      ]
+      ],
+      "description": "ゆで卵をしょうゆと酢のたれに漬けた、簡単な一品です。",
+      "en": {
+        "title": "Ramen Eggs",
+        "description": "Boiled eggs marinated in a simple tangy soy dressing.",
+        "ingredients": [
+          {
+            "name": "Eggs",
+            "amount": "3"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Vinegar",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "1/2 tsp"
+          }
+        ],
+        "steps": [
+          "Combine the soy sauce, vinegar and sugar in a food-safe bag. Add boiled eggs and refrigerate for 2–3 hours."
+        ]
+      }
     },
     {
       "id": "nasu-nibitashi",
@@ -284,7 +546,39 @@
         "なすを縦半分に切ったら斜めに切れ目を入れる。",
         "フライパンに油を引き，なすを皮目から焼く。",
         "ひっくり返して両面焼き目がついたら，だし汁，しょうゆ，みりん，しょうがを入れ，ふたをして10分煮る。"
-      ]
+      ],
+      "description": "焼いたなすにだしのうまみがしみ込む、やさしい味のおかずです。",
+      "en": {
+        "title": "Simmered Eggplant in Dashi",
+        "description": "Pan-seared eggplant gently simmered in savory dashi broth.",
+        "ingredients": [
+          {
+            "name": "Eggplants",
+            "amount": "2–3"
+          },
+          {
+            "name": "Dashi stock",
+            "amount": "200 ml"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "1/2 tbsp"
+          },
+          {
+            "name": "Mirin",
+            "amount": "3 tbsp"
+          },
+          {
+            "name": "Ginger",
+            "amount": "1 tsp"
+          }
+        ],
+        "steps": [
+          "Halve the eggplants lengthwise and score the flesh diagonally.",
+          "Heat oil in a frying pan and cook the eggplant skin-side down.",
+          "Turn and brown the other side. Add the dashi, soy sauce, mirin and ginger, cover and simmer for 10 minutes."
+        ]
+      }
     },
     {
       "id": "tamagoyaki",
@@ -309,7 +603,33 @@
       ],
       "steps": [
         "全てを混ぜて焼く。"
-      ]
+      ],
+      "description": "ほんのり甘い、わが家のたまご焼きです。",
+      "en": {
+        "title": "Tamagoyaki (Japanese Rolled Omelet)",
+        "description": "A gently sweet Japanese omelet made with our family’s usual seasonings.",
+        "ingredients": [
+          {
+            "name": "Eggs",
+            "amount": "4"
+          },
+          {
+            "name": "Sake",
+            "amount": "3 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "2 tsp"
+          }
+        ],
+        "steps": [
+          "Mix everything together and cook as a rolled omelet."
+        ]
+      }
     },
     {
       "id": "buri-teriyaki",
@@ -339,7 +659,38 @@
       "steps": [
         "フライパンに油をしいてぶりを焼く。",
         "ぶりにしょうゆ，砂糖，みりん，酒を絡める。"
-      ]
+      ],
+      "description": "ぶりに甘辛いたれを絡めた、ごはんに合う照り焼きです。",
+      "en": {
+        "title": "Yellowtail Teriyaki",
+        "description": "Pan-seared yellowtail coated in a glossy sweet soy sauce.",
+        "ingredients": [
+          {
+            "name": "Yellowtail fillets",
+            "amount": "3"
+          },
+          {
+            "name": "Soy sauce",
+            "amount": "4 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Mirin",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Sake",
+            "amount": "1/2 tbsp"
+          }
+        ],
+        "steps": [
+          "Heat oil in a frying pan and cook the yellowtail.",
+          "Add the soy sauce, sugar, mirin and sake, coating the fish in the sauce."
+        ]
+      }
     },
     {
       "id": "daikonn-oyatsu",
@@ -370,7 +721,39 @@
         "大根を厚さ2〜3ミリのいちょう切りにして大きなタッパーに入れる。",
         "酢，塩，砂糖を温め溶かす。",
         "大根の入ったタッパーに流し入れてそのままつける。しんなりなったら出来上がり。"
-      ]
+      ],
+      "description": "薄切り大根を甘酢に漬けた、ぽりぽり楽しめるおやつです。",
+      "en": {
+        "title": "Sweet Pickled Daikon",
+        "description": "Crunchy slices of daikon pickled in sweet vinegar for snacking.",
+        "ingredients": [
+          {
+            "name": "Daikon radish",
+            "amount": "1"
+          },
+          {
+            "name": "Vinegar",
+            "amount": "66 g"
+          },
+          {
+            "name": "Salt",
+            "amount": "17 g"
+          },
+          {
+            "name": "Sugar",
+            "amount": "117 g"
+          },
+          {
+            "name": "Kombu kelp",
+            "amount": "1 piece"
+          }
+        ],
+        "steps": [
+          "Cut the daikon into 2–3 mm thick quarter-rounds and place in a large container.",
+          "Heat the vinegar, salt and sugar until dissolved.",
+          "Pour over the daikon and leave to pickle. It is ready once the daikon has softened."
+        ]
+      }
     },
     {
       "id": "osugohann",
@@ -396,7 +779,34 @@
       "steps": [
         "ご飯を炊く。",
         "合わせ酢をご飯にかけ，混ぜながら冷ます。"
-      ]
+      ],
+      "description": "ほんのり甘酸っぱく味付けした、シンプルなお酢ごはんです。",
+      "en": {
+        "title": "Seasoned Vinegar Rice",
+        "description": "Simple Japanese rice seasoned with a gently sweet vinegar mixture.",
+        "ingredients": [
+          {
+            "name": "Rice",
+            "amount": "2 rice-cooker cups, uncooked (360 ml)"
+          },
+          {
+            "name": "Vinegar",
+            "amount": "66 g"
+          },
+          {
+            "name": "Sugar",
+            "amount": "20 g"
+          },
+          {
+            "name": "Salt",
+            "amount": "7 g"
+          }
+        ],
+        "steps": [
+          "Cook the rice.",
+          "Pour the combined vinegar seasoning over the rice and mix as it cools."
+        ]
+      }
     },
     {
       "id": "yuzumiso",
@@ -423,7 +833,35 @@
         "ゆずの皮をうすくむいて千切りにする。果肉は手で絞り，大さじ2の絞り汁をとっておく。",
         "小なべに砂糖，みそをいれ，木べらでよく練り混ぜて弱火に。だし汁を少しずつ加えてときのばす。",
         "つやが出てポタッと落ちるくらいのかたさになったら火からおろす。ゆずの絞り汁を加える。"
-      ]
+      ],
+      "description": "ゆずの香りを加えた、甘みのあるみそだれです。",
+      "en": {
+        "title": "Yuzu Miso",
+        "description": "A sweet miso sauce brightened with the fragrant citrus flavor of yuzu.",
+        "ingredients": [
+          {
+            "name": "Yuzu juice",
+            "amount": "2 tbsp"
+          },
+          {
+            "name": "Sugar",
+            "amount": "4 tbsp"
+          },
+          {
+            "name": "Miso",
+            "amount": "4 tbsp"
+          },
+          {
+            "name": "Instant Japanese dashi",
+            "amount": "2 tsp"
+          }
+        ],
+        "steps": [
+          "Thinly peel and julienne the yuzu zest. Squeeze the fruit to obtain 2 tablespoons of juice.",
+          "Put the sugar and miso in a small saucepan and mix well over low heat. Gradually add dashi broth to loosen.",
+          "When glossy and thick enough to drip slowly, remove from the heat and add the yuzu juice."
+        ]
+      }
     },
     {
       "id": "pumpkin-soup",
@@ -456,7 +894,41 @@
         "鍋に入れる。",
         "牛乳を3回に分けて入れ，混ぜ合わせる。",
         "中火で加熱し，沸騰直前になったら弱火にする。バター，コンソメ，塩こしょうを加えてよく混ぜ合わせ，沸騰直前になったら火から下ろす。"
-      ]
+      ],
+      "description": "かぼちゃの甘みを生かした、やさしい味のスープです。",
+      "en": {
+        "title": "Creamy Pumpkin Soup",
+        "description": "A comforting, creamy soup made with naturally sweet kabocha squash.",
+        "ingredients": [
+          {
+            "name": "Kabocha squash",
+            "amount": "1/8 squash"
+          },
+          {
+            "name": "Milk",
+            "amount": "200 ml"
+          },
+          {
+            "name": "Butter",
+            "amount": "5 g"
+          },
+          {
+            "name": "Bouillon cube",
+            "amount": "2/3 cube"
+          },
+          {
+            "name": "Salt and pepper",
+            "amount": "a little"
+          }
+        ],
+        "steps": [
+          "Remove the seeds, pulp and skin from the squash; cut into 1 cm slices.",
+          "Wrap and microwave at 600 W for 4 minutes. Mash well with a fork while hot.",
+          "Transfer to a saucepan.",
+          "Add the milk in three batches, mixing well.",
+          "Heat over medium until nearly boiling, then reduce the heat. Add the butter, bouillon, salt and pepper; mix and remove from the heat just before boiling."
+        ]
+      }
     },
     {
       "id": "kinoko-pasta",
@@ -509,7 +981,61 @@
         "スパゲッティをゆでる。",
         "スパゲッティを具材に加え，バター，めんつゆを加えてまぜる。",
         "盛り付け，青じそとのりをかける。"
-      ]
+      ],
+      "description": "しめじとベーコンをめんつゆとバターで味付けしたパスタです。",
+      "en": {
+        "title": "Japanese-Style Shimeji Pasta",
+        "description": "Pasta with shimeji mushrooms and bacon, seasoned with mentsuyu and butter.",
+        "ingredients": [
+          {
+            "name": "Spaghetti",
+            "amount": "300 g"
+          },
+          {
+            "name": "Bacon",
+            "amount": "3 slices"
+          },
+          {
+            "name": "Shimeji mushrooms",
+            "amount": "150 g"
+          },
+          {
+            "name": "Onion",
+            "amount": "150 g"
+          },
+          {
+            "name": "Salt",
+            "amount": "to taste"
+          },
+          {
+            "name": "Vegetable oil",
+            "amount": "1 tbsp"
+          },
+          {
+            "name": "Mentsuyu noodle soup base",
+            "amount": "3 tbsp"
+          },
+          {
+            "name": "Butter",
+            "amount": "15 g"
+          },
+          {
+            "name": "Shiso leaves",
+            "amount": "5 leaves"
+          },
+          {
+            "name": "Nori seaweed",
+            "amount": "to taste"
+          }
+        ],
+        "steps": [
+          "Cut the bacon into 1 cm strips, trim and separate the mushrooms, thinly slice the onion, and shred the shiso.",
+          "Heat the oil over medium heat and stir-fry the bacon, mushrooms and onion.",
+          "Cook the spaghetti.",
+          "Add the pasta to the pan with the butter and mentsuyu and toss.",
+          "Serve topped with shiso and nori."
+        ]
+      }
     }
   ]
 }
