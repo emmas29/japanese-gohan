@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Recipe } from "./recipes";
 
 type Language = "ja" | "en";
+const logo = import.meta.env.BASE_URL + "gohan-logo.jpg";
 const normalise = (value: string) => value.toLowerCase().replace(/醤油|おしょうゆ/g, "しょうゆ").replace(/[\s　・、,，()（）]/g, "");
 
 function LanguageSwitch({ language, onChange }: { language: Language; onChange: (language: Language) => void }) {
@@ -38,6 +39,12 @@ export default function HomeClient({ initialRecipes }: { initialRecipes: Recipe[
   const [language, setLanguage] = useState<Language>("ja");
   const [query, setQuery] = useState("");
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
+  const [opening, setOpening] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  useEffect(() => {
+    if (!opening) return;
+    const timer = window.setTimeout(() => setOpening(false), 1500);
+    return () => window.clearTimeout(timer);
+  }, [opening]);
   useEffect(() => { document.documentElement.lang = language; }, [language]);
   const en = language === "en";
   const filteredRecipes = useMemo(() => {
@@ -46,12 +53,30 @@ export default function HomeClient({ initialRecipes }: { initialRecipes: Recipe[
     return initialRecipes.filter((recipe) => recipe.ingredients.some((ingredient, index) =>
       normalise(ingredient.name).includes(keyword) || normalise(recipe.en?.ingredients[index]?.name ?? "").includes(keyword)));
   }, [initialRecipes, query]);
-  if (selectedRecipe) return <RecipeDetail recipe={selectedRecipe} language={language} onLanguageChange={setLanguage} onBack={() => setSelectedRecipe(null)} />;
-  return <main className="page-shell">
-    <header className="site-header main-header"><LanguageSwitch language={language} onChange={setLanguage} /><p className="eyebrow">KON-CHAN&apos;S RECIPE BOOK</p><h1>{en ? "Kon-chan's Recipe Book" : "こんちゃんレシピ集"}</h1><p className="intro">{en ? "What shall we cook today?" : "今日のごはん、なににしよう。"}</p></header>
+  function goHome() {
+    setSelectedRecipe(null);
+    setQuery("");
+    window.scrollTo(0, 0);
+    setOpening(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+  return <>
+    <nav className="logo-bar">
+      <button type="button" onClick={goHome} aria-label={en ? "Back to recipe list" : "レシピ一覧へ"}>
+        <img src={logo} alt="" width="46" height="46" />
+        <span>Japanese GOHAN</span>
+      </button>
+    </nav>
+    {opening ? <div className="logo-opening" role="status" aria-label="Japanese Gohan"><img src={logo} alt="" /></div>
+    : selectedRecipe ? <RecipeDetail recipe={selectedRecipe} language={language} onLanguageChange={setLanguage} onBack={() => setSelectedRecipe(null)} />
+    : <main className="page-shell">
+    <header className="site-header main-header">
+      <LanguageSwitch language={language} onChange={setLanguage} />
+      <h1 className="plate-title"><span>{en ? "What shall we" : "今日のごはん、"}</span><span>{en ? "cook today?" : "なににしよう。"}</span></h1>
+    </header>
     <section className="search-panel" aria-label={en ? "Search recipes by ingredient" : "材料からレシピを探す"}><label htmlFor="ingredient-search">{en ? "Search by ingredient" : "材料から探す"}</label><div className="search-input-wrap"><span aria-hidden="true">⌕</span><input id="ingredient-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder={en ? "e.g. soy sauce, eggplant" : "例：しょうゆ、ピーマン"} type="search" />{query && <button onClick={() => setQuery("")} aria-label={en ? "Clear search" : "検索をクリア"}>×</button>}</div><p>{en ? "Search using an ingredient name" : "材料名だけで検索できます"}</p></section>
     <section className="recipe-list" aria-live="polite"><div className="list-heading"><div><h2>{query ? (en ? `Results for “${query}”` : `「${query}」の検索結果`) : (en ? "Recipes" : "レシピ一覧")}</h2><span>{en ? `${filteredRecipes.length} recipes` : `${filteredRecipes.length}品`}</span></div></div>
       {filteredRecipes.length ? <div className="recipe-cards">{filteredRecipes.map((recipe, index) => <button className="recipe-card" key={recipe.id} onClick={() => setSelectedRecipe(recipe)}><span className="recipe-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><span className="card-text"><strong>{en ? recipe.en?.title ?? recipe.title : recipe.title}</strong><small>{recipe.ingredients.slice(0, 3).map((item, index) => en ? recipe.en?.ingredients[index]?.name ?? item.name : item.name).join(" ・ ")}</small></span><span className="card-arrow" aria-hidden="true">›</span></button>)}</div> : <div className="empty-state"><p>{en ? "No recipes found for this ingredient." : "この材料を使うレシピは、まだありません。"}</p><span>{en ? "Try another ingredient." : "別の材料名でも探してみてください。"}</span></div>}
     </section>
-  </main>;
+  </main>}
+  </>;
 }
