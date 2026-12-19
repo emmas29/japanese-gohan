@@ -9,3 +9,4 @@ Node.js 22.13 以降で `npm ci`、`npm start` を実行すると、ローカル
 3. `main` に push するか、Actions → Deploy recipe site → Run workflow を実行します。
 
 閲覧者は検索・閲覧のみできます。レシピを更新する場合は、リポジトリの `recipes.json` を変更して push します。
+# japanese-gohan
